@@ -1,0 +1,54 @@
+conduit
+Episode 1 / vents
+
+Short description
+
+First-person survival horror inside an industrial ventilation network.
+Outcrawl your pursuer and uncover 13 endings.
+
+Store description
+
+You pulled yourself into a broken vent to escape. Something hit you.
+When you wake, the grille is hanging by one hinge. A shaft drops away
+behind you. Something below is climbing.
+
+Stay still in the dark to pass Blackout. Crawl on GO and stop on HOLD.
+Time your way through the purge lane before the next pressure surge.
+When something starts crawling behind you, find somewhere to hide.
+
+The entire game takes place inside the ducts. There are
+13 endings to uncover across short runs. A persistent ending log records
+what you found and offers hints for the routes you missed.
+
+Windows 64-bit. Keyboard and mouse. Choose Pixel Art or ASCII
+in Options > Display. Reduced motion and separate jumpscare
+volume controls are available.
+
+Content notice: graphic fictional gore, jumpscares, loud audio and
+claustrophobic imagery.
+
+Production disclosure: Uses AI-assisted code. The airduct assets are by
+Poly Haven.
+
+Seller notes
+
+  Project type: Downloadable game
+  Platform: Windows
+  Pricing: Paid, with a minimum price set by the creator
+  Generative AI disclosure: Sound, Text & Dialog and Code
+  Suggested tags: Horror, First-Person, Psychological Horror, Multiple Endings,
+  Singleplayer, Atmospheric, Survival
+
+  Upload conduit-windows-x64.zip as the downloadable file, then use
+  the Windows platform checkbox. The store description contains no
+  ending spoilers.
+
+  Confirm the terms for the supplied copies of the Ducting kit, Classic
+  Female Ghost before uploading a paid build.
+  For the Ducting kit, review the model-access conditions in section
+  10.5.4 of the 3dsky terms against the packaged game format.
+  https://3dsky.org/faq/115/show
+
+  https://itch.io/docs/creators/getting-started
+  https://itch.io/docs/creators/pricing
+  https://itch.io/docs/creators/quality-guidelines
